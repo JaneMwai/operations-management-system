@@ -2,11 +2,11 @@
 
 A backend system designed to manage core business operations including reservations, inventory, orders, HR processes, and reporting.
 
-## 🚀 Overview
+## Overview
 
 This project is a modular backend system built to simulate real-world business operations. It focuses on scalability, clean architecture, and data integrity.
 
-## 🧱 Core Modules
+## Core Modules
 
 - Reservations Management
 - Inventory Management
@@ -14,7 +14,7 @@ This project is a modular backend system built to simulate real-world business o
 - HR Management
 - Reporting & Analytics
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - Node.js
 - TypeScript
@@ -22,7 +22,7 @@ This project is a modular backend system built to simulate real-world business o
 - REST / GraphQL APIs
 - JWT Authentication 
 
-## 🏗 Architecture
+## Architecture
 
 The system is structured in a modular way:
 
@@ -31,7 +31,7 @@ The system is structured in a modular way:
 - Controllers handle API requests
 - Database layer handles persistence with PostgreSQL
 
-## 📦 Features
+## Features
 
 - Role-based access control 
 - Secure API endpoints
